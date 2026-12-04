@@ -1,0 +1,26 @@
+/* Starlight Prospect — page chrome only; the game draws itself on the canvas. */
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #04060d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  user-select: none;
+}
+
+canvas {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  background: #05070f;
+  touch-action: none;
+}
